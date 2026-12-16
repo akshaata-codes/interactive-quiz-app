@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interactive Quiz Application</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+  <h1>Interactive Quiz Application</h1>
+ 
+  <section id="start-screen" class="card">
+    <h2>Welcome!</h2>
+    <input type="text" id="player-name" placeholder="Enter your name">
+    <select id="category">
+      <option value="web">Web Technology</option>
+      <option value="general">General Knowledge</option>
+    </select>
+    <button id="start-btn">Start Quiz</button>
+    <button id="board-btn" class="secondary">View Leaderboard</button>
+  </section>
+ 
+  <section id="quiz-screen" class="card hidden">
+    <div class="top-bar">
+      <span id="q-counter"></span>
+      <span id="timer"></span>
+      <span id="live-score"></span>
+    </div>
+    <div class="progress"><div id="progress-bar"></div></div>
+    <h3 id="question"></h3>
+    <div id="options"></div>
+    <button id="next-btn" class="hidden">Next</button>
+  </section>
+ 
+  <section id="result-screen" class="card hidden">
+    <h2>Quiz Completed</h2>
+    <p id="result-text"></p>
+    <p id="result-detail"></p>
+    <button id="restart-btn">Play Again</button>
+    <button id="board-btn2" class="secondary">Leaderboard</button>
+  </section>
+ 
+  <section id="board-screen" class="card hidden">
+    <h2>Leaderboard</h2>
+    <table id="board-table">
+      <thead><tr><th>#</th><th>Name</th><th>Category</th><th>Score</th><th>Date</th></tr></thead>
+      <tbody></tbody>
+    </table>
+    <button id="back-btn" class="secondary">Back</button>
+  </section>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
